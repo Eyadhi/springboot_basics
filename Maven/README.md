@@ -732,19 +732,12 @@ Example
 
 ```xml
 <build>
-
     <plugins>
-
         <plugin>
-
             <groupId>org.springframework.boot</groupId>
-
             <artifactId>spring-boot-maven-plugin</artifactId>
-
         </plugin>
-
     </plugins>
-
 </build>
 ```
 
@@ -776,13 +769,9 @@ Example
 
 ```xml
 <profiles>
-
     <profile>
-
         <id>dev</id>
-
     </profile>
-
 </profiles>
 ```
 
@@ -800,9 +789,7 @@ Used to avoid duplication.
 
 ```xml
 <properties>
-
     <java.version>21</java.version>
-
 </properties>
 ```
 
@@ -824,13 +811,9 @@ Example
 Ecommerce
 
 │
-
 ├── user-service
-
 ├── order-service
-
 ├── payment-service
-
 └── common
 ```
 
@@ -846,13 +829,9 @@ Example
 
 ```xml
 <dependencyManagement>
-
     <dependencies>
-
         ...
-
     </dependencies>
-
 </dependencyManagement>
 ```
 
@@ -864,15 +843,10 @@ Children inherit versions.
 
 ```xml
 <repositories>
-
     <repository>
-
         <id>central</id>
-
         <url>https://repo.maven.apache.org/maven2</url>
-
     </repository>
-
 </repositories>
 ```
 
@@ -914,7 +888,6 @@ our `pom.xml` becomes:
 
 ```xml
 <dependencies>
-
     <!-- Spring Boot Web -->
     <dependency>
         <groupId>org.springframework.boot</groupId>
@@ -1015,21 +988,15 @@ public class App {
          https://maven.apache.org/xsd/maven-4.0.0.xsd">
 
     <modelVersion>4.0.0</modelVersion>
-
-    <groupId>com.example</groupId>
-
-    <artifactId>hello-maven</artifactId>
-
-    <version>1.0.0</version>
-
-    <packaging>jar</packaging>
-
-    <properties>
+        <groupId>com.example</groupId>
+        <artifactId>hello-maven</artifactId>
+        <version>1.0.0</version>
+        <packaging>jar</packaging>
+        <properties>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
     </properties>
-
-</project>
+    </project>
 ```
 
 Compile the project:
