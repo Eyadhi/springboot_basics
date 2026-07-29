@@ -363,23 +363,14 @@ It is the heart of every Maven project.
 
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0"
-
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
-
          http://maven.apache.org/xsd/maven-4.0.0.xsd">
-
     <modelVersion>4.0.0</modelVersion>
-
     <groupId>com.company</groupId>
-
     <artifactId>student-management</artifactId>
-
     <version>1.0.0</version>
-
     <packaging>jar</packaging>
-
 </project>
 ```
 
@@ -401,9 +392,7 @@ Example
 
 ```xml
 <groupId>org.springframework.boot</groupId>
-
 <artifactId>spring-boot-starter-web</artifactId>
-
 <version>3.5.4</version>
 ```
 
@@ -797,7 +786,6 @@ Use
 
 ```xml
 <maven.compiler.source>${java.version}</maven.compiler.source>
-
 <maven.compiler.target>${java.version}</maven.compiler.target>
 ```
 
@@ -972,7 +960,6 @@ hello-maven
 package com.example;
 
 public class App {
-
     public static void main(String[] args) {
         System.out.println("Hello Maven!");
     }
